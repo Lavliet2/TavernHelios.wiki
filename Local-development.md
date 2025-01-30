@@ -4,3 +4,4 @@
 ### MenuService 
 Сервис для работы с меню CRUD операциями для блюд, столов и расписания 
   * Для работы требуется запустить контейнер с mongoDB, для удобства создан проект MongoMenuService для запуска ПКМ -> Запустить compose
+  * Если требуется работающий сервис для других API то запустите контейнеры через docker-compose ~TavernHelios\MenuService\MenuServiceServer `docker compose up --build`
